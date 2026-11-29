@@ -6,10 +6,9 @@ export default function Footer() {
       <div className="container footer__inner">
         <p>© {new Date().getFullYear()} {site.name}</p>
         <div className="footer__social">
-          <a href={site.social.facebook} target="_blank" rel="noreferrer">Facebook</a>
-          <a href={site.social.instagram} target="_blank" rel="noreferrer">Instagram</a>
-          <a href={site.social.youtube} target="_blank" rel="noreferrer">YouTube</a>
-          <a href={site.social.telegram} target="_blank" rel="noreferrer">Telegram</a>
+          <a href="https://www.facebook.com/alina.ruzytska" target="_blank" rel="noopener noreferrer">Facebook</a>
+          <a href="https://www.instagram.com/britanovaalinadentist/" target="_blank" rel="noopener noreferrer">Instagram</a>
+          <a href="https://t.me/+380675834858" target="_blank" rel="noopener noreferrer">Telegram</a>
         </div>
       </div>
     </footer>

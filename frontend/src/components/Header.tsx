@@ -2,6 +2,7 @@ import { useState } from "react";
 import { Link } from "react-router-dom";
 import { site } from "../config/site";
 import { useAppointment } from "../context/AppointmentContext";
+import logoImg from "../assets/logo.svg";
 
 const nav = [
   ["Послуги", "/#services"],
@@ -18,7 +19,9 @@ export default function Header() {
   return (
     <header className="header">
       <div className="container header__inner">
-        <Link to="/" className="logo">{site.name}</Link>
+        <Link to="/" className="logo">
+          <img src={logoImg} alt="" className="logo__img" />
+          {site.name}</Link>
         <nav className={`nav ${menu ? "nav--open" : ""}`} onClick={() => setMenu(false)}>
           {nav.map(([label, to]) => (
             <Link key={to} to={to}>{label}</Link>
