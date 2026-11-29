@@ -5,12 +5,11 @@ export const site = {
     "Ваш лікар із досвідом понад 15 років. Огляд, лікування, протезування й імплантація в одному кабінеті.",
   address: "м. Хмельницький, вул. Лісогринівецька, 16/2",
   phone: "068 208 26 78",
-  email: "info@example.com",
+  email: "alinabritanova80@gmail.com",
   hours: ["ПН–ПТ: 09:00–18:00", "СБ: 10:00–14:00", "НД: вихідний"],
   social: {
     facebook: "https://facebook.com/",
     instagram: "https://instagram.com/",
-    youtube: "https://youtube.com/",
     telegram: "https://t.me/",
   },
   reviewUrl: "https://maps.app.goo.gl/UK6Z7FTfkK4zTEXM9",
