@@ -21,7 +21,7 @@ export default function Gallery() {
             ? photos.map((url, i) => (
               <img key={url} className="gallery-img" src={url} alt={`Фото клініки ${i + 1}`} loading="lazy" decoding="async" />
             ))
-            : Array.from({ length: 6 }, (_, i) => <Placeholder key={i} label={`Фото ${i + 1}`} ratio="4 / 3" />)}
+            : Array.from({ length: 7 }, (_, i) => <Placeholder key={i} label={`Фото ${i + 1}`} ratio="4 / 3" />)}
         </div>
       </div>
     </section>
